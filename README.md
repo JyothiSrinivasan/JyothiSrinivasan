@@ -52,25 +52,6 @@ An AI-assisted cyber threat intelligence project exploring OSINT collection, thr
 
 ---
 
-### 🔐 DarkPulse AI — AI-Powered Cybersecurity Platform
-
-**Independent Cybersecurity Project**
-
-An AI-agent-oriented security platform exploring intelligent assistance across security analysis and investigation workflows.
-
-**Project focus**
-- Security alert triage
-- Reconnaissance analysis
-- Vulnerability review
-- Phishing analysis
-- AI-assisted investigation workflows
-
-**Domain:** AI Security · Cybersecurity Automation · Security Operations
-
-[**View Source Code**](https://github.com/JyothiSrinivasan/darkpulse-ai)
-
----
-
 ### 🌊 WardResQ Connect — Emergency Response Coordination Prototype
 
 **TCS Hackathon Project | Completed**
