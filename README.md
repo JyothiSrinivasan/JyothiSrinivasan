@@ -14,6 +14,31 @@ I enjoy taking ideas from concept to working prototypes, combining APIs, local A
 
 ## 🚀 Featured Projects
 
+### 🔐 QuantumVault AI — Post-Quantum Security & Migration Copilot
+
+**Kiroween Hackathon 2026 | Frankenstein Category | Completed & Deployed**
+
+An AI-powered cybersecurity platform combining real post-quantum cryptographic experiments, multi-agent security investigations, threat simulation and human-approved cryptographic migration within an immersive cinematic experience.
+
+**Highlights**
+
+- Real post-quantum cryptography using ML-KEM-768, ML-DSA-65, X25519 and AES-256-GCM
+- Hybrid TLS 1.3 handshakes with certificate validation and cryptographic benchmarking
+- Four specialized AI agents with evidence-backed investigations and security guardrails
+- Prompt injection detection, role-based tool authorization and adversarial security testing
+- Harvest Now, Decrypt Later (HNDL) threat simulation and interactive 3D network visualization
+- Human-approved migration, verification, rollback and audit-backed reporting
+- Ten interactive security modules and a six-chapter cinematic experience
+- **1,028 automated tests passed and 25/25 AI security test scenarios passed**
+
+**Tech:** Python · FastAPI · React · Three.js · OpenSSL 3.5 · Ollama · SQLite · Docker · Kiro · Render
+
+[Source Code](https://github.com/JyothiSrinivasan/quantumvault-ai) · [Live Application](https://quantumvault-ai.onrender.com/) · [Video Demo](https://youtu.be/abPO1LsYkbQ) · [Technical Blog](https://dev.to/jyothi_srinivasan/building-quantumvault-ai-with-kiro-from-quantum-threats-to-evidence-backed-security-engineering-36g5)
+
+*Live LLM analysis is available locally through Ollama. The public deployment uses validated deterministic analysis.*
+
+---
+
 ### 💳 Clearflow — AI-Powered Payment Intelligence & Cash-Flow Planning
 
 **PayPal AI Hackathon 2026 | Completed and Submitted**
