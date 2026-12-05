@@ -136,7 +136,7 @@ A prototype exploring AI-assisted emergency incident reporting and response coor
 - **Postgraduate Certification - AI, GenAI-Powered Cybersecurity**  
   IIT Roorkee × Futurense
 
-  - **Postgraduate Diploma — AI & ML**  
+- **Postgraduate Diploma — AI & ML**  
   IIIT Bangalore x UpGrad
 
 - **Postgraduate Certification — Cybersecurity**  
